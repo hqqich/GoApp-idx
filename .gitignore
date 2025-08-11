@@ -1,0 +1,8 @@
+*
+!.idx/*
+!.idx
+!.idx/
+!.gitignore
+!go.mod
+!*.go
+!README.md
